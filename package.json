@@ -1,0 +1,19 @@
+{
+  "name": "telegrambotf",
+  "version": "1.0.0",
+  "description": "bu telegram bot frontend va backend uchun yordamchi",
+  "license": "ISC",
+  "author": "Ruslan Ismoilov",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "dev": "nodemon index.js"
+    
+  },
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "node-telegram-bot-api": "^1.1.2",
+    "nodemon": "^3.1.14"
+  }
+}
